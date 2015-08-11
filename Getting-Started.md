@@ -15,3 +15,7 @@ The Adblade iOS is available via [CocoaPods](https://cocoapods.org/). To use, ad
     pod 'AdbladeSDK'
 
 If this is your first time setting up the project, run _pod install_, otherwise run _pod update_. Your workspace should then be ready to use the Adblade iOS SDK. 
+
+## Objective-C changes
+
+In addition to the above steps, Objective-C apps will need to update the _Embedded Content Contains Swift_ value in the "Build Settings" to _YES_. 
