@@ -1,5 +1,3 @@
-# Banner Integration
-
 ## Prerequisites
 
 You must have a valid Adblade publisher account and have a container id that can be used to fetch banner ads. Additionally, you must go through the [[Getting Started|Getting-Started]] guide before integrating any banners. 
