@@ -14,6 +14,8 @@ You can see an example Swift integration in our [example app](https://github.com
 
     `let abView: AdbladeBannerView = AdbladeViewFactory.createView(...) as! AdbladeBannerView`
 
+    `abView.loadAd()`
+
 3. Add the ad view to the current view. 
 
     `self.view.addSubView(abView)`
@@ -29,6 +31,8 @@ You can see an example Objective-C integration in our [example app](https://gith
 2. Create the view in the view controller class; this is often done in the _viewDidLoad_ method. 
 
     `AdbladeBannerView *abView = (AdbladeBannerView *)[AdbladeViewFactory createView:(...)];`
+
+    `[abView loadAd];`
 
 3. Add the ad view to the current view. 
 
