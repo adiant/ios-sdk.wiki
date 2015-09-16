@@ -17,6 +17,7 @@ You can see an example Swift integration in our [example app](https://github.com
             super.loadView()
         
             let abView: AdbladeInterstitialView = AdbladeViewFactory.createView(...) as! AdbladeInterstitialView
+            abView.loadAd()
             self.view = abView
         }
 
@@ -33,5 +34,6 @@ You can see an example Objective-C integration in our [example app](https://gith
 
         - (void)loadView {
             AdbladeInterstitialView *abView = (AdbladeInterstitialView *)[AdbladeViewFactory createView:(...)];
+            [abView loadAd];
             self.view = abView;
         }
